@@ -91,27 +91,27 @@
 
     <!-- Contact / Mission Control Form -->
     <section id="mission-control" class="mission-control">
-        <div class="form-wrapper">
-            <h2>Contact Mission Control</h2>
-            <p>Ready for liftoff? Fill out your parameters below for a fast, no-obligation quote.</p>
-            
-            <form action="#" method="POST">
-                <div class="form-group">
-                    <label for="name">Commander Name</label>
-                    <input type="text" id="name" required placeholder="Your Name">
-                </div>
-                <div class="form-group">
-                    <label for="phone">Launch Site Coordinates (Phone/Address)</label>
-                    <input type="text" id="phone" required placeholder="Louisville Phone & Zip Code">
-                </div>
-                <div class="form-group">
-                    <label for="payload">Describe Your Payload (Junk Details)</label>
-                    <textarea id="payload" rows="4" placeholder="What are we blasting away?"></textarea>
-                </div>
-                <button type="submit" class="btn-submit">LAUNCH CREW</button>
-            </form>
-        </div>
-    </section>
+		<div class="form-wrapper">
+			<h2>Contact Mission Control</h2>
+			<p>Ready for liftoff? Fill out your parameters below for a fast, no-obligation quote.</p>
+			
+			<form action="https://formspree.io/f/mqevrzko" method="POST">
+				<div class="form-group">
+					<label for="name">Commander Name</label>
+					<input type="text" id="name" name="name" required placeholder="Your Name">
+				</div>
+				<div class="form-group">
+					<label for="phone">Launch Site Coordinates (Phone/Address)</label>
+					<input type="text" id="phone" name="contact_info" required placeholder="Louisville Phone & Zip Code">
+				</div>
+				<div class="form-group">
+					<label for="payload">Describe Your Payload (Junk Details)</label>
+					<textarea id="payload" name="payload_details" rows="4" placeholder="What are we blasting away?"></textarea>
+				</div>
+				<button type="submit" class="btn-submit">LAUNCH CREW</button>
+			</form>
+		</div>
+	</section>
 
     <!-- Footer -->
     <footer>

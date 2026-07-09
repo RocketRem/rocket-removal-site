@@ -220,7 +220,7 @@ nav a:hover {
 /* Placeholder gradients to represent messy vs clean space theme */
 /* Connects your actual junk and clean images to the slider */
 .before-img {
-    background-image: url('Junk.png');
+    background-image: url('junk.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
