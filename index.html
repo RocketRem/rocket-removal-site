@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rocket Removal | Louisville Junk Hauling & Space Clearance</title>
+    <meta name="description" content="Make your junk disappear into space! Rocket Removal offers fast, reliable, and out-of-this-world junk removal in Louisville, KY. Free estimates.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for the space/modern aesthetic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+<!-- Header / Navigation -->
+	<header>
+		<div class="logo-container">
+			<!-- Points directly to your new saved image -->
+			<img src="logo-final.png" alt="Rocket Removal Logo" class="nav-logo">
+			<span class="brand-name">ROCKET REMOVAL</span>
+		</div>
+		<nav>
+			<a href="#services">Services</a>
+			<a href="#trajectory">How it Works</a>
+			<a href="#mission-control" class="cta-btn">Book Launch</a>
+		</nav>
+	</header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+    <div class="stars"></div>
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1>We Make Junk <span class="highlight">Disappear Into Space</span></h1>
+            <p>Blast off cluttered basements, old appliances, and heavy debris with Louisville’s ultra-fast junk removal crew. Point at the clutter, and watch it vanish.</p>
+            <div class="hero-buttons">
+                <a href="#mission-control" class="btn-primary">Initiate Free Estimate</a>
+                <a href="tel:5025550100" class="btn-secondary">Call Mission Control</a>
+            </div>
+        </div>
+
+        <div class="hero-video-wrapper">
+            <video autoplay loop muted playsinline class="hero-video">
+                <source src="hero-animation.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+</section>
+
+    <!-- Interactive Before/After (The Wormhole Visual) -->
+    <section id="trajectory" class="interactive-space">
+        <h2>Our Multi-Stage Trajectory</h2>
+        <p class="subtitle">See how we transform your space from a chaotic black hole to total orbital clarity.</p>
+        
+        <div class="slider-container">
+            <div class="img-container before-img">
+                <div class="label">Black Hole (Messy)</div>
+            </div>
+            <div class="img-container after-img">
+                <div class="label">Orbital Clarity (Clean)</div>
+            </div>
+            <input type="range" min="0" max="100" value="50" class="slider" id="space-slider">
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="services">
+        <h2>What We Blast Into Orbit</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Whole Home Declutter</h3>
+                <p>Basements, attics, garages, and entire estate cleanouts. No payload is too heavy.</p>
+            </div>
+            <div class="card">
+                <h3>Appliance & E-Waste</h3>
+                <p>Old refrigerators, washers, dryers, and outdated electronics safely recycled or stripped down.</p>
+            </div>
+            <div class="card">
+                <h3>Furniture Disposal</h3>
+                <p>Old mattresses, couches, and heavy sectionals launched right out of your sight.</p>
+            </div>
+            <div class="card">
+                <h3>Construction Debris</h3>
+                <p>Drywall, wood, tile, and renovation cleanup for contractors and DIYers alike.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Mission Control Form -->
+    <section id="mission-control" class="mission-control">
+        <div class="form-wrapper">
+            <h2>Contact Mission Control</h2>
+            <p>Ready for liftoff? Fill out your parameters below for a fast, no-obligation quote.</p>
+            
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Commander Name</label>
+                    <input type="text" id="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Launch Site Coordinates (Phone/Address)</label>
+                    <input type="text" id="phone" required placeholder="Louisville Phone & Zip Code">
+                </div>
+                <div class="form-group">
+                    <label for="payload">Describe Your Payload (Junk Details)</label>
+                    <textarea id="payload" rows="4" placeholder="What are we blasting away?"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">LAUNCH CREW</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Rocket Removal | Louisville Junk Hauling. All Rights Reserved.</p>
+        <p>Proudly serving Louisville, KY and surrounding orbits.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
